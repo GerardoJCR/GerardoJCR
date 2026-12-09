@@ -29,7 +29,7 @@ Software engineer and **full stack developer** based in Lima, Peru. I design and
 const gerardo = {
   role: "Full Stack Developer",
   location: "Lima, Peru 🇵🇪",
-  work: ["Full Stack Developer"],
+  work: ["Full Stack Developer "],
   builds: ["Web apps", "Mobile apps", "POS systems", "Landing pages"],
   focus: "Custom code, no templates",
   offline: "🎸 Playing guitar",
@@ -68,23 +68,23 @@ const gerardo = {
 <h2 align="center">📊 GitHub Profile Analytics</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub-GerardoJCR-0e0e0e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: GerardoJCR" />
-  <img src="https://img.shields.io/badge/Profile-Gerardo%20Chevarria-d72424?style=for-the-badge" alt="Profile: Gerardo Chevarria" />
-  <img src="https://img.shields.io/badge/Building-Web%20Apps%20%2B%20POS-8a1717?style=for-the-badge" alt="Building: Web apps + POS" />
+  <a href="https://github.com/GerardoJCR"><img src="https://img.shields.io/badge/GitHub-GerardoJCR-0e0e0e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: GerardoJCR" /></a>
+  <a href="YOUR_URL_HERE"><img src="https://img.shields.io/badge/Profile-Gerardo%20Chevarria-d72424?style=for-the-badge" alt="Profile: Gerardo Chevarria" /></a>
+  <a href="https://github.com/GerardoJCR?tab=repositories"><img src="https://img.shields.io/badge/Building-Web%20Apps%20%2B%20POS-8a1717?style=for-the-badge" alt="Building: Web apps + POS" /></a>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="Profile details" />
+  <a href="https://github.com/GerardoJCR"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="Profile details" /></a>
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="GitHub stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="Top languages by repo" />
+  <a href="https://github.com/GerardoJCR?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="GitHub stats" /></a>
+  <a href="https://github.com/GerardoJCR?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="Top languages by repo" /></a>
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="Top languages by commit" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28&utcOffset=-5" alt="Commits per hour (UTC -5)" />
+  <a href="https://github.com/GerardoJCR?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28" alt="Top languages by commit" /></a>
+  <a href="https://github.com/GerardoJCR"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GerardoJCR&theme=tokyonight&title_color=d72424&text_color=e6e6e1&icon_color=d72424&chart_color=d72424&bg_color=111111&border_color=2a2a28&utcOffset=-5" alt="Commits per hour (UTC -5)" /></a>
 </p>
 
 <p align="center">
