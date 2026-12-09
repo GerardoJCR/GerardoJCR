@@ -21,7 +21,7 @@
 
 <br />
 
-## `> who am I`
+## `> whoami`
 
 Software engineer and **full stack developer** based in Lima, Peru. I design and build custom websites, mobile apps and systems —from the first idea to launch— for businesses and entrepreneurs ready to grow.
 
@@ -29,7 +29,7 @@ Software engineer and **full stack developer** based in Lima, Peru. I design and
 const gerardo = {
   role: "Full Stack Developer",
   location: "Lima, Peru 🇵🇪",
-  work: ["Full Stack Developer @Conflux", "Co-founder @Drakow Solutions"],
+  work: ["Full Stack Developer @ Conflux", "Co-founder @ Drakow Solutions"],
   builds: ["Web apps", "Mobile apps", "POS systems", "Landing pages"],
   focus: "Custom code, no templates",
   offline: "🎸 Playing guitar",
@@ -65,15 +65,26 @@ const gerardo = {
 
 <br />
 
-## `> stats`
+<h2 align="center">📊 GitHub Profile Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GerardoJCR&theme=transparent" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GerardoJCR&theme=transparent" alt="Top languages" />
+  <img src="https://img.shields.io/badge/GitHub-GerardoJCR-0e0e0e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: GerardoJCR" />
+  <img src="https://img.shields.io/badge/Profile-Gerardo%20Chevarria-38bdf8?style=for-the-badge" alt="Profile: Gerardo Chevarria" />
+  <img src="https://img.shields.io/badge/Building-Web%20Apps%20%2B%20POS-7c3aed?style=for-the-badge" alt="Building: Web apps + POS" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GerardoJCR&hide_border=true&background=00000000&ring=d72424&fire=d72424&currStreakLabel=d72424&currStreakNum=8b8b8b&sideNums=8b8b8b&sideLabels=8b8b8b&dates=8b8b8b&stroke=8b8b8b" alt="Contribution streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GerardoJCR&theme=tokyonight" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GerardoJCR&theme=tokyonight" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GerardoJCR&theme=tokyonight" alt="Top languages by repo" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GerardoJCR&theme=tokyonight" alt="Top languages by commit" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GerardoJCR&theme=tokyonight&utcOffset=-5" alt="Commits per hour (UTC -5)" />
 </p>
 
 <p align="center">
