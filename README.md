@@ -21,7 +21,7 @@
 
 <br />
 
-## `> whoami`
+## `> who am I`
 
 Software engineer and **full stack developer** based in Lima, Peru. I design and build custom websites, mobile apps and systems —from the first idea to launch— for businesses and entrepreneurs ready to grow.
 
@@ -29,7 +29,7 @@ Software engineer and **full stack developer** based in Lima, Peru. I design and
 const gerardo = {
   role: "Full Stack Developer",
   location: "Lima, Peru 🇵🇪",
-  work: ["Full Stack Developer @ Conflux", "Co-founder @ Draco Solutions"],
+  work: ["Full Stack Developer @Conflux", "Co-founder @Drakow Solutions"],
   builds: ["Web apps", "Mobile apps", "POS systems", "Landing pages"],
   focus: "Custom code, no templates",
   offline: "🎸 Playing guitar",
