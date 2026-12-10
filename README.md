@@ -21,7 +21,7 @@
 
 <br />
 
-## `> whoami`
+## `> Who am I?`
 
 Software engineer and **full stack developer** based in Lima, Peru. I design and build custom websites, mobile apps and systems —from the first idea to launch— for businesses and entrepreneurs ready to grow.
 
@@ -38,7 +38,7 @@ const gerardo = {
 
 <br />
 
-## `> stack`
+## `> Stack`
 
 <table>
   <tr>
