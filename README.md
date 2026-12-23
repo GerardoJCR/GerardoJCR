@@ -1,6 +1,6 @@
 <!-- ═══════════ HEADER ═══════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e0e0e,100:d72424&height=220&section=header&text=GERARDO%20CHEVARRIA&fontSize=64&fontColor=f3f4ef&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Lima%2C%20Peru&descSize=18&descAlignY=58&animation=fadeIn" alt="Gerardo Chevarria — Full Stack Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e0e0e,100:d72424&height=220&section=header&text=GERARDO%20CHEVARRIA&fontSize=64&fontColor=f3f4ef&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%Arequipa%2C%20Peru&descSize=18&descAlignY=58&animation=fadeIn" alt="Gerardo Chevarria — Full Stack Developer" />
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ Software engineer and **full stack developer** based in Lima, Peru. I design and
 ```ts
 const gerardo = {
   role: "Full Stack Developer",
-  location: "Lima, Peru 🇵🇪",
+  location: "Arequipa, Peru 🇵🇪",
   work: ["Full Stack Developer "],
   builds: ["Web apps", "Mobile apps", "POS systems", "Landing pages"],
   focus: "Custom code, no templates",
