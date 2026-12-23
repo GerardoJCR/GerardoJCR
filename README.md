@@ -1,6 +1,6 @@
 <!-- ═══════════ HEADER ═══════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e0e0e,100:d72424&height=220&section=header&text=GERARDO%20CHEVARRIA&fontSize=64&fontColor=f3f4ef&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%Arequipa%2C%20Peru&descSize=18&descAlignY=58&animation=fadeIn" alt="Gerardo Chevarria — Full Stack Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e0e0e,100:d72424&height=220&section=header&text=GERARDO%20CHEVARRIA&fontSize=64&fontColor=f3f4ef&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Arequipa%2C%20Peru&descSize=18&descAlignY=58&animation=fadeIn" alt="Gerardo Chevarria — Full Stack Developer" />
 </p>
 
 <p align="center">
