@@ -29,10 +29,10 @@ Software engineer and **full stack developer** based in Lima, Peru. I design and
 const gerardo = {
   role: "Full Stack Developer",
   location: "Arequipa, Peru 🇵🇪",
-  work: ["Full Stack Developer "],
+  work: ["Developer at Conflux" , "Freelancer"],
   builds: ["Web apps", "Mobile apps", "POS systems", "Landing pages"],
   focus: "Custom code, no templates",
-  offline: "🎸 Playing guitar",
+  offline: "🎸 Playing guitar", "Playing videogames",
 };
 ```
 
